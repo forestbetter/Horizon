@@ -5,218 +5,173 @@ date: 2026-12-09
 lang: zh
 ---
 
-> 从 21 条内容中筛选出 8 条重要资讯。
+> 从 21 条内容中筛选出 6 条重要资讯。
 
 ---
 
 **科技财经**
-1. [Stratechery 评论：英伟达收购迈络思的取舍与纽约时报收购 Letterboxd](#item-tech-finance-1) ⭐️ 5.0/10
-2. [推理服务商转向自购 GPU，新云厂商要求预付款](#item-tech-finance-2) ⭐️ 5.0/10
-
-**财经新闻**
-1. [国内首个智驾险在北京试点上线，首批覆盖 8 家车企 372 款车型](#item-finance-news-1) ⭐️ 7.0/10
-2. [路透：中国批准 2023 年以来首批对美镓出口，数量不足 1 吨](#item-finance-news-2) ⭐️ 7.0/10
+1. [AI 推理公司转向自购 GPU，云服务商要求预付算力费用](#item-tech-finance-1) ⭐️ 5.0/10
 
 **科技新闻**
-1. [欧盟将 AWS 与 Azure 列为 DMA 守门人，限六个月合规](#item-tech-news-1) ⭐️ 8.0/10
-2. [微软呼吁美国明年上半年立法禁止危险 AI 能力](#item-tech-news-2) ⭐️ 7.0/10
-3. [谷歌发布 Nano Banana 3 图像模型](#item-tech-news-3) ⭐️ 7.0/10
-4. [Perplexity 智能体扩展至英伟达本地设备](#item-tech-news-4) ⭐️ 7.0/10
+1. [欧盟将 AWS 与 Azure 列为 DMA 守门人](#item-tech-news-1) ⭐️ 8.0/10
+2. [谷歌发布图像模型 Nano Banana 3](#item-tech-news-2) ⭐️ 7.0/10
+3. [Perplexity 智能体登陆英伟达本地设备](#item-tech-news-3) ⭐️ 7.0/10
+4. [OpenRouter 报告：单周 250 万亿 token，智能体占 79%](#item-tech-news-4) ⭐️ 7.0/10
+5. [Kroah-Hartman：2026 年 Linux 内核安全修复增长 500%](#item-tech-news-5) ⭐️ 7.0/10
 
 ---
 
 ## 科技财经
 
 <a id="item-tech-finance-1"></a>
-### [Stratechery 评论：英伟达收购迈络思的取舍与纽约时报收购 Letterboxd](https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/) ⭐️ 5.0/10
+### [AI 推理公司转向自购 GPU，云服务商要求预付算力费用](https://www.newcomer.co/p/inference-providers-move-to-invest) ⭐️ 5.0/10
 
-Stratechery 作者 Ben Thompson 在评论中称，英伟达收购迈络思（Mellanox）的故事本质是取舍问题，并认为批评英伟达的人否认了这一现实；他同时评价《纽约时报》收购影评社交平台 Letterboxd 是一笔明智的交易。所给内容仅为导语式概述，未提供交易金额、时间或具体细节。
-
-rss · Stratechery · 12月8日 19:00
-
-**「背景」** 英伟达于 2019 年 3 月宣布收购以色列高速数据中心网络设备商 Mellanox，交易于 2020 年 4 月完成，交易价值 70 亿美元，是当时英伟达最大的一笔收购。据 TechCrunch 报道，《纽约时报》公司将以 3.3 亿美元全现金从加拿大控股公司 Tiny Ltd 手中收购影评社交平台 Letterboxd。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://nvidianews.nvidia.com/news/nvidia-completes-acquisition-of-mellanox-creating-major-force-driving-next-gen-data-centers">NVIDIA Completes Acquisition of Mellanox, Creating Major ...</a></li>
-<li><a href="https://xpertegic.com/case_studies/why-nvidia-acquired-mellanox-for-7-1-billion-before-the-ai-boom/">NVIDIA Mellanox Acquisition: Buying the AI Bottleneck</a></li>
-<li><a href="https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/">The New York Times is acquiring Letterboxd for $330M | TechCrunch</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Nvidia`, `#Mellanox`, `#New York Times`, `#acquisitions`, `#tech industry`
-
----
-
-<a id="item-tech-finance-2"></a>
-### [推理服务商转向自购 GPU，新云厂商要求预付款](https://www.newcomer.co/p/inference-providers-move-to-invest) ⭐️ 5.0/10
-
-据 Newcomer 报道，推理服务提供商 Baseten、Modal 以及可能包括 Fireworks 正在筹集大额融资，用于投资购买 GPU，原因是被称为“新云”（neocloud，专门出租 GPU 算力的云服务商）的供应商要求客户预先付款。报道称，这反映出算力需求旺盛、获取算力的成本上升；其中 Fireworks 的融资尚未得到确认。
+据 Newcomer 报道，AI 推理服务商 Baseten 和 Modal 正在筹集大额融资，据称 Fireworks 也在进行类似融资，用于投资 GPU；原因是被称为“neoclouds”的算力云服务商要求客户为算力预付费用。报道未披露融资金额、估值或时间等具体数字，Fireworks 的融资也尚未确认。
 
 rss · Newcomer · 12月8日 23:37
 
-**「背景」** 推理服务商是专门运行已训练好的 AI 模型、按使用量向客户收费的公司；neocloud（新型 GPU 云）则是以 GPU 为核心、按小时或长期合约出租算力的云服务商。据 Runtimewire 援引彭博社报道，Modal 和 Baseten 正分别洽谈约 150 亿美元和 260 亿美元的估值融资，但该估值信息来自外部报道，并非本次消息确认的成交结果。
+**「背景」** Baseten、Modal 和 Fireworks 都属于“推理服务商”：它们把训练好的 AI 模型部署到 GPU 上运行，并按使用量向开发者收费。据工具结果，Modal 提供无服务器推理，开发者无需自行管理服务器或规划算力容量；Baseten 提供专用 GPU 和按分钟计费；Fireworks 则在共享 GPU 上运行自研推理引擎。
 
-**「影响」** 若预付款要求持续，Baseten、Modal 等推理服务商需自行垫付资金购买 GPU，其现金压力将上升，并可能把成本转嫁给使用其推理服务的企业客户。
+**「影响」** 若这些融资落地，Baseten、Modal 等推理服务商将把更多资金用于自购 GPU，以应对 neocloud（专门提供 GPU 算力的云服务商）要求预付算力费用的模式；这会使它们的现金流更依赖外部融资，而非按用量付费的云支出。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://runtimewire.com/article/modal-baseten-funding-talks-inference-valuations">Modal and Baseten seek funding at $15B and $26B valuations</a></li>
-<li><a href="https://enzu.com/dedicated-gpu-cluster-vs-neocloud.php">Neocloud vs Data Center: Rent GPUs or Own &amp; Colocate? | Enzu</a></li>
-<li><a href="https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-evolution-of-neoclouds-and-their-next-moves">Neoclouds ’ challenges and next moves | McKinsey</a></li>
-<li><a href="https://www.edgepedia.org/neocloud">Neocloud — Edgepedia</a></li>
+<li><a href="https://aiengineeringfromscratch.com/lesson?path=phases/17-infrastructure-and-production/02-inference-platform-economics">Inference Platform Economics — Fireworks , Together</a></li>
+<li><a href="https://mangodeveloper.com/articles/modal-labs-triples-valuation-to-1575b-as-inference-gold-rush-accelerates">Modal Labs Triples Valuation to $15.75B as Inference Gold Rush...</a></li>
+<li><a href="https://www.newcomer.co/p/inference-providers-move-to-invest">Inference Providers Move to Invest in GPUs as Neoclouds ...</a></li>
+<li><a href="https://www.amcompute.com/blog/state-of-the-neoclouds-2026">State of the Neoclouds 2026: 536 GPU Cloud Operators ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI infrastructure`, `#GPU compute`, `#venture funding`, `#cloud computing`, `#neoclouds`
-
----
-
-## 财经新闻
-
-<a id="item-finance-news-1"></a>
-### [国内首个智驾险在北京试点上线，首批覆盖 8 家车企 372 款车型](https://tech.ifeng.com/c/8yh3zWp9sHw?hl=zh-CN) ⭐️ 7.0/10
-
-国内首个智能网联新能源汽车商业保险已在北京试点上线，人保、平安、太平洋等 15 家险企参与，首批覆盖北汽、理想、小米等 8 家车企的 372 款 L2 级家用车型，并将领航辅助、自动泊车、充电、OTA 升级等场景纳入主险责任。
-
-telegram · zaihuapd · 12月8日 20:22
-
-**「背景」** 这是国内首个针对智能网联新能源汽车的专属商业车险，由北京金融监管局在金融监管总局指导下推动，从启动产品开发到试点上线历经八个多月筹备。此前新能源汽车普遍沿用传统车险条款，智能驾驶相关场景缺乏专门的保险约定。
-
-**「影响范围」** 该试点目前仅面向北京新购置的名录内智能网联新能源新车，因此直接受益的是北京地区购买这 8 家车企 372 款车型的消费者；其他地区车主暂不适用。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://cj.sina.com.cn/articles/view/1650111241/625ab30904001iedo">国内首个智驾险北京试点上线 八家车企372款车型纳入_新浪财经</a></li>
-<li><a href="https://baike.baidu.com/item/%E6%99%BA%E8%83%BD%E7%BD%91%E8%81%94%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E5%95%86%E4%B8%9A%E4%BF%9D%E9%99%A9/67560388">智能网联新能源汽车商业保险_百度 ... - 百度百科</a></li>
-<li><a href="https://www.21jingji.com/article/20261209/herald/ec31c339469703a5ddf6340e300765b9.html">国内首个智驾险落地 首批覆盖八家车企372款产品丨盘前线索 - 21经济网</a></li>
-<li><a href="https://finance.eastmoney.com/a/202612083950264853.html">国内首个智驾险来了！首批落地覆盖北汽、理想、小米、小鹏等8家车企国...</a></li>
-<li><a href="https://news.qq.com/rain/a/20261208A0DFR100">国内首个智驾险北京试点落地 覆盖八家车企_腾讯新闻</a></li>
-
-</ul>
-</details>
-
-**标签**: `#智能驾驶保险`, `#车险试点`, `#新能源汽车`, `#北京`, `#保险监管`
-
----
-
-<a id="item-finance-news-2"></a>
-### [路透：中国批准 2023 年以来首批对美镓出口，数量不足 1 吨](https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/) ⭐️ 7.0/10
-
-路透社援引三名知情人士报道，中国已批准自 2023 年实施出口管制以来首批对美镓出口，其中两人称这批货不足 1 公吨，大约在上月特朗普与习近平深圳会晤前后获批；目前不清楚是否还有其他批次获批，中国商务部未回应置评请求。
-
-telegram · zaihuapd · 12月8日 21:42
-
-**「背景」** 中国 2024 年 12 月实际禁止对美出口镓，2025 年 11 月暂停禁令，但出口数据显示 2023 年 6 月以来没有镓金属运往美国；镓是半导体等产业使用的关键矿产。
-
-**标签**: `#critical minerals`, `#export controls`, `#China-US trade`, `#semiconductors`, `#gallium`
+**标签**: `#AI infrastructure`, `#venture funding`, `#GPUs`, `#cloud computing`, `#compute costs`
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [欧盟将 AWS 与 Azure 列为 DMA 守门人，限六个月合规](https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html) ⭐️ 8.0/10
+### [欧盟将 AWS 与 Azure 列为 DMA 守门人](https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html) ⭐️ 8.0/10
 
-欧盟委员会于 12 月 8 日将亚马逊 AWS 和微软 Azure 正式指定为《数字市场法》（DMA）下的“守门人”，要求两家公司在六个月内完成合规。此前今年 6 月的初步认定已认为这两家云服务商应受该法约束。亚马逊回应称这一认定在事实和法律上都是错误的，并将向欧盟法院上诉；微软则表示监管机构忽视了谷歌云和 Gemini 日益增强的实力。欧盟给出的理由是，这两家是欧洲最大的云服务商，企业客户对其依赖度高且难以转向其他供应商。DMA 实施以来，被正式指定为守门人的企业共有 7 家，包括 Alphabet、苹果、亚马逊、微软、Meta、字节跳动和 Booking。
+欧盟委员会于 12 月 8 日将亚马逊 AWS 和微软 Azure 正式指定为《数字市场法》（DMA）下的“守门人”，要求两家公司在六个月内完成合规。此前 6 月的初步认定已认为这两家云服务应受该法约束。欧盟委员会表示，两家是欧洲最大的云服务商，企业依赖度高且难以转向其他供应商。亚马逊称这一认定在事实和法律上都是错误的，将向欧盟法院上诉；微软则表示监管机构忽视了谷歌云和 Gemini 日益增强的实力。DMA 实施以来，共有 7 家企业被正式指定为守门人，包括 Alphabet、苹果、亚马逊、微软、Meta、字节跳动和 Booking。
 
 telegram · zaihuapd · 12月9日 10:53
 
-**「背景」** 《数字市场法》（DMA）是欧盟针对大型在线平台的反垄断监管框架，被认定的“守门人”须遵守一系列义务，包括不得优待自家服务、降低用户迁移壁垒、开放数据与互操作性等。亚马逊和微软此前已因电商、桌面系统等其他服务被列为 DMA 守门人，欧盟委员会于 2025 年 11 月 18 日启动针对两家云服务的市场调查，并在 2026 年 6 月作出初步认定，认为 AWS 与 Azure 应受该法约束。
+**「背景」** 《数字市场法》（DMA）是欧盟针对大型在线平台的事前监管规则，被指定的“守门人”须在限期内履行一系列开放与公平竞争义务，否则面临处罚。在云服务方面，欧盟委员会于 2025 年 11 月 18 日启动针对亚马逊和微软云服务的市场调查，并于 2026 年 6 月作出初步认定，认为 AWS 和 Azure 应受 DMA 约束；两家公司此前已因其他服务被列为守门人。
 
-**「影响」** 若六个月内合规要求落地，欧洲使用 AWS 与 Azure 的企业客户在云服务迁移、软件捆绑与定价方面将获得更强的监管保障；但两家公司已表示将上诉或质疑认定依据，最终义务范围仍存在不确定性。
+**「影响」** AWS 与 Azure 须在六个月内履行 DMA 义务，包括降低企业客户迁移壁垒、消除软件捆绑与跨平台迁移限制；谷歌云因市场份额差距约三个百分点未被指定，形成不对称的合规竞争格局。两家公司须在欧盟委员会敲定云服务具体规则之前先行合规，且亚马逊已提起上诉，执行时间表仍存不确定性。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://wallstreetcn.com/articles/3787603">欧 盟 再度重拳出击美国科技巨头！ AWS 、 Azure ...</a></li>
 <li><a href="https://f5.pm/go-425779.html">欧 盟 初步决 定 将亚马逊 AWS 和微软 Azure ...</a></li>
 <li><a href="https://m.jiemian.com/article/14648409_sina.html">欧 盟 委 员 会 初步认 定 AWS 及 Azure ...</a></li>
-<li><a href="https://www.computerweekly.com/news/366655687/EU-names-AWS-and-Azure-as-DMA-cloud-gatekeepers-in-six-month-push">EU names AWS and Azure as DMA cloud gatekeepers in six-month ...</a></li>
-<li><a href="https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma">EU names AWS and Azure its first cloud gatekeepers under the DMA</a></li>
+<li><a href="https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en">Commission designates Amazon&#x27;s and Microsoft&#x27;s cloud services ...</a></li>
+<li><a href="https://qsentinel.com/knowledge-base/legal-exposure/dma-cloud-gatekeeper-designation-aws-azure-and-what-it-means/">DMA Cloud Gatekeeper Designation: AWS, Azure and What It ...</a></li>
+<li><a href="https://aiweekly.co/alerts/eu-names-aws-and-azure-its-first-cloud-gatekeepers-under-dma">EU names AWS and Azure its first cloud gatekeepers under DMA</a></li>
 
 </ul>
 </details>
 
-**标签**: `#欧盟DMA`, `#云计算监管`, `#AWS`, `#Azure`, `#反垄断`
+**标签**: `#欧盟DMA`, `#云计算`, `#AWS`, `#Azure`, `#科技监管`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [微软呼吁美国明年上半年立法禁止危险 AI 能力](https://www.cnn.com/2026/12/08/tech/microsoft-ai-law) ⭐️ 7.0/10
+### [谷歌发布图像模型 Nano Banana 3](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator) ⭐️ 7.0/10
 
-微软总裁布拉德·史密斯于 12 月 8 日发文，呼吁美国在明年上半年通过两党立法，禁止企业发布危险的 AI 能力，他当天还将与国会议员会面。微软提出的五点方案包括：禁止用于破解加密的 AI，禁止前沿模型在缺乏有效人类监督的情况下自主改进，并对最先进模型实施政府监管、要求核验用户身份。这一主张将加密破解和前沿模型失控式自我改进列为需要以立法方式限制发布的具体风险，并试图把最先进模型的政府监管与用户身份核验纳入同一政策框架。
+谷歌于 12 月 9 日发布图像模型 Nano Banana 3，并从当天起在 Gemini 应用、谷歌搜索等产品中向全球推送。该模型支持编辑图中的单个对象，可用十六进制色值改色、指定字体，并支持透明背景和自定义风格。Google AI Pro 和 Ultra 订阅用户还可在 Google Pics、Docs、Slides 和 Drive 中使用该模型。谷歌表示，新模型在多轮一致性、主体一致性和文字渲染方面有所改进。
 
-telegram · zaihuapd · 12月8日 22:50
+telegram · zaihuapd · 12月9日 01:06
 
-**「背景」** 微软此次表态以白皮书形式提出五点监管方案，由总裁布拉德·史密斯在赴国会山与议员会面当天发布。方案聚焦“最危险”的 AI 能力，明确点名可用于破解加密的 AI 系统，并主张对最先进模型实施政府监管与用户身份核验。史密斯还提出应讨论是否对最前沿的 AI 研究设定法律边界，其主张被认为比此前行业立场更为激进。
+**「背景」** Nano Banana 是谷歌 Gemini 系列中的图像生成与编辑模型，此前版本以对话式修图和主体一致性见长。Nano Banana 3 延续这一产品线，重点提升精确控制能力，例如通过多张参考图保持品牌风格一致、借助 Gemini 的实时知识与网页搜索更准确地渲染现实主体，并适配不同宽高比。谷歌同时将其开放给企业用户，通过 API 在 Gemini for business 中提供，并逐步扩展到 Google Pics 等订阅产品。
 
-**「影响」** 若该立法在明年上半年通过，发布前沿模型的企业将面临政府评估与叫停机制，云服务商需按风险核验用户身份，开放权重模型则适用较轻规则。
+**「影响」** 对使用 Gemini 和谷歌搜索的普通用户而言，Nano Banana 3 将对象级编辑、十六进制色值改色、字体指定和透明背景等精细控制直接带入日常图像生成流程；Google AI Pro 和 Ultra 订阅用户还可在 Google Pics、Docs、Slides 和 Drive 中使用这些能力。
 
 <details><summary>参考链接</summary>
 <ul>
-<li>Microsoft calls for urgent action to legally restrict AI before a ‘crisis’ - KVIA</li>
-<li>Microsoft Calls for Legislation to Restrict &quot;Most Dangerous&quot; AI Capabilities, Proposes Five-Point AI Regulatory Framewor…</li>
-<li>AI is &#x27;slipping beyond our control&#x27;: Microsoft president Brad Smith lays out 5-point plan for tougher safety rules | Mint</li>
-<li><a href="https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/">Microsoft calls for AI safety law that would let the ...</a></li>
-<li><a href="https://www.unite.ai/microsoft-asks-congress-to-pass-comprehensive-ai-safety-legislation/">Microsoft Asks Congress to Pass Comprehensive AI Safety ...</a></li>
+<li><a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3">Announcing Nano Banana 3 | Google Cloud Blog</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3 brings precise creative control to your images</a></li>
+<li><a href="https://9to5google.com/2026/12/08/nano-banana-3-launch/">Google rolling out Nano Banana 3, new Gemini app image editor</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI regulation`, `#AI safety`, `#policy`, `#Microsoft`, `#encryption`
+**标签**: `#generative-ai`, `#image-models`, `#google-deepmind`, `#product-launch`, `#ai-tools`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [谷歌发布 Nano Banana 3 图像模型](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator) ⭐️ 7.0/10
+### [Perplexity 智能体登陆英伟达本地设备](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/) ⭐️ 7.0/10
 
-谷歌于 12 月 9 日发布图像模型 Nano Banana 3，并从当天起在 Gemini 应用、谷歌搜索等产品中向全球推送。该模型支持编辑图片中的单个对象、用十六进制色值改色、指定字体，并支持透明背景和自定义风格。Google AI Pro 和 Ultra 订阅用户还可在 Google Pics、Docs、Slides 和 Drive 中使用该模型。谷歌称其在多轮一致性、主体一致性和文字渲染方面有所改进。
+英伟达于 12 月 8 日表示，Perplexity 正将其智能体从云端扩展到本地设备，其 Portable Computer 可在 DGX Spark、RTX Spark PC 和 RTX GPU 上运行，并由 Nemotron 开放模型负责多模型编排和端侧智能体能力。英伟达称，内部试点已运行超过 200 万次会话，平均每次会话包含约 15 个智能体操作；面向全球内部开放后的启动活动在 4 天内带来数千次注册。该消息来自英伟达官方博客，属于厂商公告，带有推广性质，目前披露的技术细节有限，尚无独立验证。
 
-telegram · zaihuapd · 12月9日 01:06
+telegram · zaihuapd · 12月9日 11:41
 
-**「背景」** Nano Banana 是谷歌 DeepMind 推出的图像生成模型系列，此前版本已在 Gemini 中提供图像生成与编辑能力。此次发布的 Nano Banana 3 是谷歌所称“迄今最好的图像模型”，官方博客称其目标是让用户对视觉创作获得更精确的控制。除消费级产品外，谷歌云博客表示该模型同日起通过 API 在 Gemini for business 中提供，并逐步向 agent 推送。
+**「背景」** Perplexity 此前主要通过云端 GPU 运行其智能体，而 Portable Computer 是其面向本地优先场景推出的产品，可在设备上启动任务或安排周期性工作，仅在需要时调用云端模型。英伟达的 Nemotron 是一系列开放模型，在此次方案中负责多模型编排与端侧智能体运行。据 Perplexity 介绍，Portable Computer 可在 NVIDIA DGX Spark 上运行 Qwen 3.8 27B 或经后训练的 PPLX 27B，30B 的 Nemotron 3.5 Lightning 也将加入模型选择列表。
 
-**「影响」** 对 Google AI Pro 和 Ultra 订阅用户而言，Nano Banana 3 将图像生成与编辑能力扩展至 Google Pics、Docs、Slides 和 Drive，并配合 Gemini 中重新设计的图库与自定义风格功能，可能改变其在办公与设计流程中的使用方式。
+**「影响」** 对使用 DGX Spark、RTX Spark PC 或 RTX GPU 的开发者与企业用户而言，Perplexity 智能体可在本地硬件上运行，并由 Nemotron 开放模型完成多模型编排，从而在端侧保留智能体访问控制；英伟达内部试点超过 200 万次会话、平均每次 15 个智能体操作的数据，可作为该方案在受控企业环境中可用性的初步参考。
 
 <details><summary>参考链接</summary>
 <ul>
-<li>Nano Banana 3 brings precise creative control to your images</li>
-<li>Announcing Nano Banana 3 | Google Cloud Blog</li>
-<li>Introducing Nano Banana 3 and a fresh new image experience in Gemini</li>
-<li><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/">Nano Banana 3 brings new image tools to Gemini</a></li>
+<li><a href="https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/">Perplexity Computer Runs on NVIDIA Accelerated Computing ...</a></li>
+<li><a href="https://www.perplexity.ai/hub/blog/introducing-portable-computer-for-local-first-ai">Introducing Portable Computer for local-first AI - perplexity.ai</a></li>
+<li><a href="https://www.perplexity.ai/hub/products/portable-computer">Portable Computer: Local-First AI - perplexity.ai</a></li>
+<li><a href="https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/">Perplexity Computer Runs on NVIDIA Accelerated Computing...</a></li>
+<li><a href="https://nemotron-ai.com/">NVIDIA Nemotron AI | Open Multimodal Models for Agentic AI</a></li>
 
 </ul>
 </details>
 
-**标签**: `#generative-ai`, `#image-generation`, `#google-deepmind`, `#gemini`, `#product-launch`
+**标签**: `#on-device AI`, `#AI agents`, `#NVIDIA`, `#Perplexity`, `#open models`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Perplexity 智能体扩展至英伟达本地设备](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/) ⭐️ 7.0/10
+### [OpenRouter 报告：单周 250 万亿 token，智能体占 79%](https://openrouter.ai/state-of-ai/2026) ⭐️ 7.0/10
 
-英伟达于 12 月 8 日表示，Perplexity 正将其智能体从云端扩展到本地设备，其 Portable Computer 可在 DGX Spark、RTX Spark PC 和 RTX GPU 上运行，并由 Nemotron 开放模型负责多模型编排和端侧智能体。英伟达称，内部试点已运行超过 200 万次会话，平均每次会话包含 15 个智能体操作；在全球内部开放后的启动活动中，4 天内带来了数千次注册。这一进展意味着 Perplexity 的智能体能力不再局限于云端，而是向本地与边缘推理场景延伸，并依托英伟达硬件与 Nemotron 模型形成端侧编排方案。
+OpenRouter 年度 AI 报告称，2026 年 11 月最后一个完整周平台处理了 250 万亿个 token，而 2025 年 12 月 1 日当周为 5.4 万亿个。报告将增长首要归因于智能体：11 月由智能体 API 密钥发送的 token 占比达 79%，2025 年 12 月为 19%。同期开放权重模型的 token 份额从 2025 年 12 月 1 日当周的 31% 升至 11 月 23 日当周的 78%。这些数据来自 OpenRouter 单一平台的自报统计，二手摘要未说明统计口径、定义或验证方法，因此应视为趋势性信号而非经独立核实的行业结论。
 
-telegram · zaihuapd · 12月9日 11:41
+telegram · zaihuapd · 12月9日 12:11
 
-**「背景」** Perplexity 此前以云端智能体服务为主，其 Portable Computer 是面向本地运行的智能体应用，可在 NVIDIA DGX Spark 或配备受支持 RTX GPU、AMD Ryzen AI Max 系列处理器且显存不低于 24GB 的 Windows/Linux PC 上运行，默认不依赖云端，从而支持本地、私密的流程且不计入 token 限额。英伟达则通过 Nemotron 开放模型提供多模型编排与端侧智能体能力，这为 Perplexity 将智能体从云端延伸到本地设备提供了软硬件基础。
+**「背景」** OpenRouter 是一个聚合多家大模型 API 的路由平台，开发者可通过统一接口调用不同厂商的模型，其平台流量数据常被用来观察模型使用趋势。该平台此前已发布年度《State of AI》报告，本次数据即出自其 2026 年度报告。需要注意的是，OpenRouter 上的用量只反映经由该平台调用的部分，许多用户直接通过模型原厂渠道使用闭源模型，因此平台内开放权重模型的份额未必等同于整体市场格局。
 
-**「影响」** 对使用 DGX Spark、RTX Spark PC 或 RTX GPU 的开发者与企业而言，Perplexity 智能体可在本地硬件上运行，并由 Nemotron 开放模型完成多模型编排，从而减少对云端推理的依赖。英伟达内部试点超过 200 万次会话、平均每次 15 个智能体操作的数据，可作为评估本地智能体工作负载的参考，但该数据来自厂商自述，尚缺独立验证。
+**「影响」** 若该口径成立，依赖 OpenRouter 路由的开发者与模型提供方需重新评估容量规划与成本结构，因为智能体工作负载和开放权重模型已成为平台流量的主体。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://blogs.nvidia.com/blog/local-ai-open-source-models-agents-nemotron/">NVIDIA and Local AI Community Fuel Open Source... | NVIDIA Blog</a></li>
-<li><a href="https://www.perplexity.ai/hub/products/portable-computer">Portable Computer : Local -First AI</a></li>
-<li><a href="https://www.agenticbrew.ai/news/cb3546ce-d860-4da6-ba55-72436f29c4b3/perplexity-s-portable-computer-local-ai-agent-on-nvidia-dgx-spark">Perplexity &#x27;s Portable Computer : local AI agent on NVIDIA DGX ...</a></li>
-<li>Nvidia gives its staff Perplexity’s AI agent after a 2M-session pilot</li>
-<li>NVIDIA Rolls Out Perplexity Computer to Employees Worldwide – Unite.AI</li>
-<li>NVIDIA Perplexity Computer Pilot: 2M Sessions Claimed | explainx.ai Blog</li>
+<li><a href="https://openrouter.ai/state-of-ai/2026">State of AI 2026 | OpenRouter</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50810899">State of AI , 2026 | Hacker News</a></li>
+<li><a href="https://extrapolator.ai/2026/11/16/hugging-face-switches-to-openrouter-for-open-weight-model-routing/">Hugging Face switches to OpenRouter for open - weight model routing</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI agents`, `#local inference`, `#NVIDIA`, `#Perplexity`, `#edge computing`
+**标签**: `#AI agents`, `#open-weight models`, `#LLM infrastructure`, `#AI industry trends`, `#token usage`
+
+---
+
+<a id="item-tech-news-5"></a>
+### [Kroah-Hartman：2026 年 Linux 内核安全修复增长 500%](http://social.kernel.org/) ⭐️ 7.0/10
+
+Linux 稳定版内核维护者 Greg Kroah-Hartman 于 12 月 8 日在 social.kernel.org 表示，2026 年 Linux 内核接受的变更比 2025 年增加 40%，Bug 修复增加 200%，安全修复增加 500%，维护者面临很大压力。相关数据出自他 12 月 9 日在日本开源峰会发表的主题演讲幻灯片，演讲题为“Linux in the Land of LLMs”。该消息经 Telegram 频道转述，具体统计口径与数据尚未得到独立核实。
+
+telegram · zaihuapd · 12月9日 18:35
+
+**「背景」** Greg Kroah-Hartman 是 Linux 内核稳定版（stable）分支的主要维护者，也是 Linux 基金会的研究员，长期负责将修复与安全补丁回合并发布到各稳定版本。他于 2026 年 12 月 9 日在东京举行的开源峰会日本站（Open Source Summit Japan）发表主题演讲，题为“Linux in the Land of LLMs”，相关数据此前已发布在 social.kernel.org 上。该演讲将内核变更、Bug 修复与安全修复的激增与 LLM 参与内核开发联系起来，但具体统计口径与验证情况在现有材料中尚不明确。
+
+**「影响」** 若这些数字得到确认，最直接受影响的是 Linux 稳定版维护者与 staging 等子系统的审核者：他们需要在变更量激增的情况下维持审查质量。Kroah-Hartman 此后已对 drivers/staging 中 LLM 生成的补丁采取限制性政策，仅对真实安全修复保留例外，显示维护压力正转化为具体的准入规则。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://ossjapan2026.sched.com/event/2aekw/keynote-linux-in-the-land-of-llms-greg-kroah-hartman-linux-kernel-maintainer-fellow-the-linux-foundation">OSS Japan + ALS + ELC Asia 2026: Keynote: Linux in the Land ...</a></li>
+<li><a href="https://www.youtube.com/watch?v=_MwMLPmMccs">Keynote: Linux in the Land of LLMs - Greg Kroah-Hartman ... OSS Japan + ALS + ELC Asia 2026: Keynote: Greg Kroah-Hartman ... Linux kernel security fixes are up 500% this year, and AI is why Keynote: Linux in the Land of LLMs - Greg Kroah-Hartman ... Linux in the Land of LLMs Linux Kernel Security Fixes Up 500% in 2026, Stable ...</a></li>
+<li><a href="https://www.phoronix.com/news/Linux-Staging-Reject-LLMs">Linux&#x27;s Staging Area To Now Reject LLM-Generated Patches ...</a></li>
+<li><a href="https://freenode.net/article/kernel-staging-maintainer-will-reject-llm-generated-patches">Kernel staging maintainer will reject LLM-generated patches</a></li>
+
+</ul>
+</details>
+
+**标签**: `#linux-kernel`, `#open-source`, `#security`, `#llm`, `#software-maintenance`
 
 ---
