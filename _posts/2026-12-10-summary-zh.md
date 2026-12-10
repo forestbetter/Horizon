@@ -10,152 +10,184 @@ lang: zh
 ---
 
 **财经新闻**
-1. [美联储一致加息 25 个基点，利率区间升至 4%至 4.25%](#item-finance-news-1) ⭐️ 9.0/10
-2. [英伟达补交季报并披露内控缺陷，黄仁勋基本年薪降至 1 美元](#item-finance-news-2) ⭐️ 8.0/10
-3. [恒大地产债权总额超万亿元，货币资金仅能覆盖约 0.036%](#item-finance-news-3) ⭐️ 8.0/10
-4. [彭博社：手机存储芯片合约价近两年首跌，AI 内存超级周期现裂痕](#item-finance-news-4) ⭐️ 7.0/10
-5. [苹果就欧盟 18.4 亿欧元反垄断罚款出庭上诉](#item-finance-news-5) ⭐️ 7.0/10
+1. [恒大地产债权总额超万亿元，现金仅够覆盖约 0.036%](#item-finance-news-1) ⭐️ 8.0/10
 
 **科技新闻**
-1. [OpenAI 发布 textGrain 文本水印技术](#item-tech-news-1) ⭐️ 8.0/10
-2. [谷歌 Ultra 订阅开放第三方编程工具独立额度](#item-tech-news-2) ⭐️ 7.0/10
+1. [研究者称证明布尔函数对称 q 稳定性猜想并完成 Lean 4 验证](#item-tech-news-1) ⭐️ 8.0/10
+2. [英 AI 安全研究所称 Kimi K3.1 Pro 网络攻击能力比肩 Claude Mythos 5](#item-tech-news-2) ⭐️ 8.0/10
+3. [OpenAI 披露 ChatGPT 单次查询耗水约 0.97 毫升](#item-tech-news-3) ⭐️ 7.0/10
+4. [谷歌 Ultra 订阅开放第三方编程工具独立额度](#item-tech-news-4) ⭐️ 7.0/10
+5. [OpenAI 发布 textGrain 文本水印论文](#item-tech-news-5) ⭐️ 7.0/10
+6. [Kimi 将发首款 Flash 轻量模型，适配平头哥等国产芯片](#item-tech-news-6) ⭐️ 7.0/10
 
 ---
 
 ## 财经新闻
 
 <a id="item-finance-news-1"></a>
-### [美联储一致加息 25 个基点，利率区间升至 4%至 4.25%](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2) ⭐️ 9.0/10
+### [恒大地产债权总额超万亿元，现金仅够覆盖约 0.036%](https://www.caixin.com/2026-12-09/102513743.html) ⭐️ 8.0/10
 
-美联储 12 月 9 日以 12 比 0 的投票结果，将联邦基金利率目标区间上调 25 个基点至 4%至 4.25%，声明称通胀仍然偏高，加息有助于通胀及时回到 2%的目标。
-
-telegram · zaihuapd · 12月10日 08:21
-
-**「背景」** 据路透社报道，这一决定没有采纳特朗普总统的降息呼吁；美联储同时发布的预测显示，2027 年至少还将加息 50 个基点，18 名官员中有 8 人预计当年会第三次加息。
-
-**「影响」** 利率上升会推高信用卡、汽车贷款等与基准利率挂钩的借贷成本，并影响房贷利率和储蓄收益；上述 2027 年加息路径属于预测，并非已确定的政策。
-
-**标签**: `#Federal Reserve`, `#monetary policy`, `#interest rates`, `#inflation`, `#forward guidance`
-
----
-
-<a id="item-finance-news-2"></a>
-### [英伟达补交季报并披露内控缺陷，黄仁勋基本年薪降至 1 美元](https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/) ⭐️ 8.0/10
-
-12 月 9 日，英伟达向美国证券交易委员会补交此前延期的季度报告（Form 10-Q），披露内部调查发现财务报告内控存在重大缺陷，但未导致过往财报错报；同日另一份监管文件显示，首席执行官黄仁勋的年度基本薪资将从 150 万美元降至 1 美元，期限至 2028 财年结束，期间不再获得额外的现金或股权激励。
-
-telegram · zaihuapd · 12月10日 09:05
-
-**「背景」** 黄仁勋于 11 月 11 日辞职时放弃了约 1.89 亿美元的未归属股权奖励，后于 11 月 23 日复任总裁兼首席执行官；降薪方案由董事会薪酬委员会制定并获其同意。
-
-**「影响」** 内控重大缺陷的披露可能受到投资者和监管机构关注，但文件称其未导致过往财报错报，影响范围因此有限。
-
-**标签**: `#Nvidia`, `#corporate governance`, `#SEC filings`, `#executive compensation`, `#internal controls`
-
----
-
-<a id="item-finance-news-3"></a>
-### [恒大地产债权总额超万亿元，货币资金仅能覆盖约 0.036%](https://www.caixin.com/2026-12-09/102513743.html) ⭐️ 8.0/10
-
-恒大地产破产清算案首次债权人会议披露，7481 户已知债权人申报债权总额约 1.06 万亿元，而公司货币资金仅 3.84 亿元，仅能覆盖约 0.036%的债权；管理人初步判定公司已资不抵债。
+恒大地产破产清算案首次债权人会议披露，已知债权人 7481 户、债权总额约 1.06 万亿元，而公司货币资金仅 3.84 亿元，只能覆盖约 0.036%的债权；管理人初步判定公司已资不抵债。
 
 telegram · zaihuapd · 12月10日 15:00
 
-**「背景」** 破产清算中，管理人负责清查资产与债务，债权人会议是债权人了解进展并参与程序的主要场合；恒大地产另有 3707.57 亿元对外债权，其中 98.2%为关联方债权，实际可回收金额和最终清偿率尚不明确。
+**「背景」** 破产清算指法院接管企业、变卖资产后按顺序向债权人分配，清偿比例取决于可回收资产；恒大地产另有 3707.57 亿元对外债权，其中 98.2%为关联方债权，实际能收回多少及最终清偿率尚不明确。
 
-**「影响」** 清偿率取决于后续资产追收，管理人表示将继续调查追收历史违规分红等并适时申请宣告破产，因此上述债权人的实际受偿金额目前仍无法确定。
+**「影响」** 按现有现金测算，普通债权人可获清偿的比例极低，最终结果取决于关联方债权等资产的追收进展。
 
-**标签**: `#China property`, `#bankruptcy`, `#creditors`, `#insolvency`, `#Evergrande`
-
----
-
-<a id="item-finance-news-4"></a>
-### [彭博社：手机存储芯片合约价近两年首跌，AI 内存超级周期现裂痕](https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand) ⭐️ 7.0/10
-
-彭博社报道，11 月智能手机用 NAND 闪存合约价近两年来首次下跌，服务器内存价格也趋于平稳。自 10 月以来，三星、SK 海力士和美光市值合计蒸发近 9600 亿美元。
-
-telegram · zaihuapd · 12月9日 21:37
-
-**「背景」** 此前市场普遍预期，AI 需求能让内存行业摆脱数十年来的涨跌循环，这一预期支撑了亚洲数万亿美元的股市涨幅和硬件投资。
-
-**「影响」** 伯恩斯坦分析师预计，内存价格可能在一年内见顶，NAND 闪存价格半年内就会开始下跌；若成真，内存芯片买家与相关投资者将面对价格周期转向。
-
-**标签**: `#memory chips`, `#semiconductors`, `#AI demand`, `#market selloff`, `#NAND pricing`
-
----
-
-<a id="item-finance-news-5"></a>
-### [苹果就欧盟 18.4 亿欧元反垄断罚款出庭上诉](https://www.wsj.com/tech/apple-challenges-eus-2-billion-antitrust-fine-7fb20883?st=Yjzs9h&amp;amp;reflink=desktopwebshare_permalink) ⭐️ 7.0/10
-
-苹果律师于 12 月 9 日在欧盟第二高等法院出庭，就欧盟反垄断机构开出的 18.4 亿欧元（约 20 亿美元）罚款提出上诉；该罚款针对苹果对 App Store 上音乐流媒体服务的处理方式。苹果主张，监管官员没有找到可信证据证明音乐流媒体应用或用户受到损害。
-
-telegram · zaihuapd · 12月9日 23:21
-
-**「背景」** 欧盟委员会于 2024 年 3 月对苹果开出这笔 18.4 亿欧元罚款，认定其 App Store 规则限制了音乐流媒体竞争对手；苹果同年 5 月正式提起上诉，本周在卢森堡的欧盟普通法院（欧盟第二高等法院）进行口头辩论。
-
-**「影响」** 若法院维持罚款，苹果需缴纳 18.4 亿欧元；但裁决尚未作出，最终结果仍不确定。此案结果也将为欧盟对大型科技公司 App Store 规则的执法确立先例。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/">Apple Takes Its $2 Billion EU Fine To Court - Engadget</a></li>
-<li><a href="https://www.globalbankingandfinance.com/apple-challenges-astonishing-unprecedented-2-billion-eu-fine/">Apple Disputes €1.84 Billion EU Fine in Spotify Antitrust Case</a></li>
-<li><a href="https://economictimes.indiatimes.com/tech/technology/apple-fights-1-8-billion-eu-antitrust-fine-for-curbs-on-spotify/articleshow/110303358.cms?ref=nova.kapualabs.com&amp;from=mdr">EU antitrust fine : Apple fights €1.8 billion EU antitrust fine for curbs...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#antitrust`, `#Apple`, `#EU regulation`, `#App Store`, `#legal appeal`
+**标签**: `#China property`, `#bankruptcy`, `#corporate debt`, `#insolvency`, `#creditors`
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [OpenAI 发布 textGrain 文本水印技术](https://cdn.openai.com/pdf/5355b4b4-9738-4fb1-9027-5c1cbbc4200c/textgrain-entropy-calibrated-watermarking-for-language-model-text-dec-2026.pdf) ⭐️ 8.0/10
+### [研究者称证明布尔函数对称 q 稳定性猜想并完成 Lean 4 验证](https://arxiv.org/abs/2612.11578) ⭐️ 8.0/10
 
-OpenAI 联合宾夕法尼亚大学和耶鲁大学的研究人员发布论文，介绍文本水印技术 textGrain，这是一种面向语言模型输出的熵校准水印方法。测试显示，未经编辑的 GPT-5.4 水印文本检测率约为 90%，随机删除 20% 单词后检测率降至 47.26%，仍高于 SynthID-Text 和 TextSeal。该技术已在欧盟地区用于符合条件的 ChatGPT 与 Codex 文本输出，API 客户可在受支持模型上自愿开启。
+Adel Javanmard、Vahab Mirrokni 和 David P. Woodruff 于 2026 年 12 月 7 日在 arXiv 发布论文，称证明了布尔函数对称 q 稳定性猜想在 q∈\[1/2,9\]、相关系数 ρ∈\[-1,1\] 时成立。论文称相关定理已用 Lean 4 完成形式化验证，代码发布在 google-research 的 GitHub 仓库。作者还表示 q=1/2 和 q=9 两个端点都已无法再放宽。该结果目前仅为作者声明，尚待同行评议与独立复核。
 
-telegram · zaihuapd · 12月10日 14:30
+telegram · zaihuapd · 12月10日 16:30
 
-**「背景」** 文本水印是在语言模型生成过程中，按密钥对候选词采样施加统计偏置，使输出带有可检测的隐藏信号，同时尽量不影响可读性。检测方通常只需持有生成文本和密钥即可判断来源，无需知道生成时的具体配置。textGrain 属于这一方向，其论文标题为《Entropy-Calibrated Watermarking for Language Model Text》，并配有 OpenAI 于 10 月 5 日发布的博客文章。
+**「背景」** 布尔函数稳定性猜想属于理论计算机科学与泛函分析交叉领域，研究布尔函数在噪声或相关扰动下与常数函数、坐标函数等极值函数之间的接近程度，q 稳定性是其中一类以指数 q 参数化的定量版本。该猜想此前主要围绕特定 q 值或区间被讨论，端点情形通常最难处理。Lean 4 是支持机器检查证明的交互式定理证明器，近年来被用于形式化组合数学与理论计算机科学结果，其验证可独立于作者的人工推导检查证明正确性。
 
-**「影响」** 欧盟地区符合条件的 ChatGPT 与 Codex 文本输出将默认带有 textGrain 水印，而 API 客户仍默认关闭、需在受支持模型上自愿开启；OpenAI 同时提示，检测结果不能用于判定作者身份或内容真实性。
+**「影响」** 若该证明与 Lean 4 形式化经同行评审确认，研究布尔函数分析及 q 稳定性相关不等式的理论研究者将获得一个在 q∈\[1/2,9\] 区间内可直接引用的定理，且端点 q=1/2 与 q=9 的紧性意味着该区间无法再向外扩展。由于目前仅有作者声明、尚无独立验证，其实际影响仍待评估。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://cdn.openai.com/pdf/e9508624-d767-41b6-a26d-e34ca798ada6/textgrain-entropy-calibrated-watermarking-for-language-model-text.pdf">textGrain technical report</a></li>
-<li><a href="https://www.alphaxiv.org/abs/2610.textgrain-entropy-calibrated-watermarking">textGrain : Entropy - Calibrated Watermarking for Language Model ...</a></li>
-<li><a href="https://factlen.com/news/openai-deploys-textgrain-watermarking-to-comply-with-eu-ai-act-transparency-rule-35612-3fad6dd4">OpenAI Deploys &#x27; textGrain &#x27; Watermarking to Comply With EU AI</a></li>
-<li>Our approach to EU text provenance rules - OpenAI</li>
-<li>OpenAI plans textGrain watermarks for ChatGPT and Codex in the EU</li>
-<li>OpenAI textGrain: Watermarking Text Under the EU AI Act</li>
+<li><a href="https://arxiv.org/abs/2612.11578">[2612.11578] A Proof of the Symmetric q-Stability Conjecture ...</a></li>
+<li><a href="https://github.com/google-research/symmetric-q-stability-lean/tree/main/">The symmetric q-stability conjecture on [1/2, 9] in Lean 4</a></li>
+<li><a href="https://leanweekly.news/">Lean Weekly</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI watermarking`, `#LLM provenance`, `#OpenAI research`, `#AI safety`, `#text generation`
+**标签**: `#formal verification`, `#Lean 4`, `#Boolean functions`, `#theoretical computer science`, `#arXiv`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [谷歌 Ultra 订阅开放第三方编程工具独立额度](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) ⭐️ 7.0/10
+### [英 AI 安全研究所称 Kimi K3.1 Pro 网络攻击能力比肩 Claude Mythos 5](https://x.com/AISecurityInst/status/2130331607638872158) ⭐️ 8.0/10
 
-Google DeepMind 宣布启动一项为期 30 天的试点，允许 Google AI Ultra 订阅用户在第三方编程智能体中直接调用 Gemini 模型，以收集开发者反馈。第三方工具使用单独的月度额度池，不占用 Antigravity、Gemini 应用和 AI Studio 的现有额度。首批支持 Amp、Vercel 旗下 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi，试点截至 2027 年 1 月 9 日。可用模型为 Gemini 4 Neon、Carbon、Hydrogen 及 Gemini 3.5 Flash-Lite。该试点仅限个人 Gmail 账户，AI Pro、Plus、Workspace 及企业版暂不支持，重度编码场景仍首推用量上限最高的 Antigravity。
+英国 AI 安全研究所（AISI）称，月之暗面 Kimi K3.1 Pro 在三项新模拟网络攻击测试中表现与 Claude Mythos 5 相当，成为首个达到该攻击性网络能力水平的开放权重模型。测试按 API 原样进行，未越狱或修改，Kimi 未拒绝任何黑客任务。AISI 称，2026 年 6 月的闭源前沿能力已公开可用；Kimi 在 Doing Life 的 10 次尝试中 3 次完成，Mythos 5 为 2 次，更难测试中 Kimi 10 次成功 1 次。两者均未攻破 Zero Energy。AISI 提示测试无主动防御且尝试次数有限，不能排除小幅差异。
 
-telegram · zaihuapd · 12月10日 12:36
+telegram · zaihuapd · 12月10日 18:00
 
-**「背景」** Google AI Ultra 是谷歌面向重度 AI 用户的最高档订阅，此前 Gemini 模型主要通过 Antigravity、Gemini 应用和 AI Studio 等谷歌自有入口使用。第三方编程智能体通常需要用户自行配置 API 密钥或依赖非官方方式接入 Gemini，而谷歌条款明确禁止复用 Antigravity 登录或在第三方应用中使用非官方插件。此次试点正是要在官方渠道之外，为 Ultra 订阅者提供一条合规的第三方工具接入路径。
+**「背景」** 英国 AI 安全研究所（AISI）是英国政府设立的机构，负责在部署前评估前沿 AI 模型的能力与风险，其网络靶场测试用于衡量模型执行攻击性网络任务的水平。开放权重模型指参数可公开下载和自行部署的模型，此前在这类攻击性网络能力评估中通常落后于闭源前沿模型。AISI 已在其官方博客发布本次对比结果，称 Kimi K3.1 Pro 是首个达到该能力水平的开放权重模型。
 
-**「影响」** 使用上述第三方编程智能体的个人 Ultra 订阅者可在不消耗原有 Gemini 应用、AI Studio 和 Antigravity 额度的前提下试用 Gemini 模型，但企业及 Workspace 用户短期内无法获得这一能力。
+**「影响」** 若该评估成立，Kimi K3.1 Pro 将成为首个在模拟攻击性网络任务上达到 Claude Mythos 5 水平的开放权重模型，意味着此前仅限闭源前沿模型的高端网络攻防能力已可被公开获取，直接抬高依赖模型访问门槛的防御方与平台方的风险基线。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Use your Google AI Ultra plan in eligible coding agents</a></li>
-<li><a href="https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/">Google letting AI Ultra users access Gemini 4 in other coding agents</a></li>
+<li><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">Kimi K 3 . 1 Pro performs comparably to Claude Mythos ... | AISI Work</a></li>
+<li><a href="https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute">Chinese open-weight AI found to be as good at cyber-attacks ...</a></li>
+<li><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#google-deepmind`, `#gemini`, `#ai-coding-agents`, `#developer-tools`, `#subscription-quotas`
+**标签**: `#AI safety`, `#open-weight models`, `#cyber capability evaluation`, `#frontier models`, `#benchmarking`
+
+---
+
+<a id="item-tech-news-3"></a>
+### [OpenAI 披露 ChatGPT 单次查询耗水约 0.97 毫升](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) ⭐️ 7.0/10
+
+OpenAI 于 12 月 9 日发布报告，基于 2026 年 7 月 ChatGPT 和 Codex 的真实请求估算，单次查询平均在数据中心耗水约 0.97 毫升，美国站点发电环节平均另耗水 11 毫升。OpenAI 同时称，3 月至 7 月单次查询平均耗电下降 27%，数据中心平均耗水下降 49%。不过这些数据只覆盖略多于四分之一的推理算力，不含训练、API 流量和芯片制造，因此不能代表 ChatGPT 整体或 OpenAI 全部业务的资源消耗。
+
+telegram · zaihuapd · 12月10日 09:50
+
+**「背景」** AI 模型及其数据中心消耗多少电力和水资源，一直是外界争论激烈的话题，但科技公司此前很少公开单次请求级别的可量化数据。OpenAI 此次发布研究，估算回答 ChatGPT 和 Codex 查询所消耗的能源、水资源与排放，并说明了方法论和局限。
+
+**「影响」** 对关注 AI 环境足迹的读者而言，这是 OpenAI 首次给出可核对的单次查询耗水与耗电口径，但数据仅覆盖略多于四分之一的推理算力，且不含训练、API 流量与芯片制造，因此不能直接外推为 ChatGPT 整体或 AI 行业的资源消耗水平。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/">How much water and electricity does AI use? - OpenAI</a></li>
+<li><a href="https://www.sbs.com.au/news/article/chatgpt-energy-water-consumption/4bdrsf4ak">How much energy and water does your ChatGPT query use? OpenAI ...</a></li>
+<li>How much water and electricity does AI use? | OpenAI</li>
+<li>OpenAI Says a ChatGPT Query Uses a Sesame Seed&#x27;s Worth of Water, but a New Study Warns of Bigger Problems - Benzinga</li>
+<li>30 million ChatGPT queries equal one shower&#x27;s worth of water, says OpenAI | Tech News - Business Standard</li>
+
+</ul>
+</details>
+
+**标签**: `#AI 基础设施`, `#数据中心`, `#能耗与水资源`, `#OpenAI`, `#可持续性`
+
+---
+
+<a id="item-tech-news-4"></a>
+### [谷歌 Ultra 订阅开放第三方编程工具独立额度](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) ⭐️ 7.0/10
+
+Google DeepMind 宣布启动一项为期 30 天的试点，允许 Google AI Ultra 订阅用户在第三方编程智能体中直接调用 Gemini 4 模型，以收集开发者反馈。第三方工具使用单独的月度额度池，不占用 Antigravity、Gemini 应用和 AI Studio 的现有额度。首批支持 Amp、Vercel 旗下 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi，试点截至 2027 年 1 月 9 日。可用模型为 Gemini 4 Neon、Carbon、Hydrogen 及 Gemini 3.5 Flash-Lite。该试点仅限个人 Gmail 账户，AI Pro、Plus、Workspace 及企业版暂不支持；谷歌表示重度编码仍首推用量上限最高的 Antigravity。
+
+telegram · zaihuapd · 12月10日 12:36
+
+**「背景」** Google AI Ultra 是谷歌面向重度 AI 用户的高阶订阅档位，此前其 Gemini 模型额度主要绑定在 Antigravity、Gemini 应用和 AI Studio 等谷歌自有入口。第三方编程智能体（如 Amp、OpenCode 等）通常需要开发者自行配置 API 密钥或按量付费，无法直接复用订阅额度。此次试点正是尝试把订阅权益延伸到外部编码工具，并以独立额度池的方式与自有产品用量分开计算。
+
+**「影响」** 对使用 Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode 或 Pi 的 Google AI Ultra 个人订阅者而言，试点期内可在这些工具中直接调用 Gemini 4 模型，且消耗独立的月度额度，不会挤占 Antigravity、Gemini 应用和 AI Studio 的现有配额。不过该试点仅限个人 Gmail 账户，AI Pro、Plus、Workspace 及企业版用户暂无法使用。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Use your Google AI Ultra plan in eligible coding agents</a></li>
+<li><a href="https://jetstream.blog/en/google-ai-ultra-third-party-coding-agents-pilot-20270109/">Google AI Ultra Third - Party Coding Agents Pilot Launches...</a></li>
+<li><a href="https://aistudio.google.com/docs/google-ai-plan-in-other-apps">Use your Google AI Ultra plan in eligible coding agents - Gemini API</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Use your Google AI Ultra plan in eligible coding agents</a></li>
+<li><a href="https://aistudio.google.com/docs/google-ai-plan-in-other-apps">Use your Google AI Ultra plan in eligible coding agents ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI coding agents`, `#Google Gemini`, `#developer tools`, `#subscription pricing`, `#AI industry`
+
+---
+
+<a id="item-tech-news-5"></a>
+### [OpenAI 发布 textGrain 文本水印论文](https://cdn.openai.com/pdf/5355b4b4-9738-4fb1-9027-5c1cbbc4200c/textgrain-entropy-calibrated-watermarking-for-language-model-text-dec-2026.pdf) ⭐️ 7.0/10
+
+OpenAI 联合宾夕法尼亚大学和耶鲁大学研究人员发布论文，介绍名为 textGrain 的文本水印技术。测试显示，未经编辑的 GPT-5.4 水印文本检测率约为 90%，在随机删除 20% 单词后降至 47.26%，但仍高于 SynthID-Text 和 TextSeal。该技术已在欧盟地区用于符合条件的 ChatGPT 与 Codex 文本输出，API 客户也可在受支持模型上自愿开启。
+
+telegram · zaihuapd · 12月10日 14:30
+
+**「背景」** 文本水印通过在语言模型生成文本时嵌入可检测的统计信号，使第三方能够判断一段文字是否由模型生成，是 AI 内容溯源与真实性验证的重要技术路径。textGrain 是一种“熵校准”的无偏水印方法，其核心思路是把采样熵的平均损失作为显式、可调的预算，从而在可检测性与文本质量之间取得平衡。据检索到的资料，OpenAI 于 2026 年 10 月 5 日发布相关博客文章，随后公开了描述 textGrain 数学细节的技术报告，并在 arXiv 上发布了题为《Entropy-Calibrated Watermarking for Language Model Text》的论文。
+
+**「影响」** 欧盟地区符合条件的 ChatGPT 与 Codex 文本输出现已默认嵌入不可见水印，API 客户可在受支持模型上自愿开启，这意味着相关用户生成内容的可追溯性将默认提高。
+
+<details><summary>参考链接</summary>
+<ul>
+<li>[PDF] textGrain: Entropy-Calibrated Watermarking for Language Model ...</li>
+<li>Entropy-Calibrated Watermarking for Language Model Text - arXiv</li>
+<li>textGrain: Entropy-Calibrated Watermarking for Language Model ...</li>
+<li>Our approach to EU text provenance rules | OpenAI</li>
+<li>OpenAI Text Watermark: ChatGPT EU Rollout and textGrain | CellCog</li>
+<li>ChatGPT Text in the EU Now Carries a Watermark: What OpenAI’s textGrain Code Shows</li>
+
+</ul>
+</details>
+
+**标签**: `#AI watermarking`, `#OpenAI`, `#content provenance`, `#LLM research`, `#AI policy`
+
+---
+
+<a id="item-tech-news-6"></a>
+### [Kimi 将发首款 Flash 轻量模型，适配平头哥等国产芯片](https://m.weibo.cn/status/RvjC8rgdD) ⭐️ 7.0/10
+
+据《晚点 LatePost》独家报道，月之暗面（Kimi）近期将发布首款轻量级 Flash 模型，目前已有体验版。该模型的激活参数仅为旗舰 K3.1 Pro 的几分之一；K3.1 Pro 总参数为 2.8 万亿、激活参数为 1040 亿。新模型的目标是对标 DeepSeek 同类模型的推理速度与低成本，并尽可能保留 K3 的核心能力。该模型已完成阿里平头哥等国产芯片的推理适配，也能在英伟达 H 系列芯片上高效运行，从而腾出更多 B 系列算力用于训练下一代旗舰模型。上述信息来自二手转述的报道，具体规格与性能尚未得到官方确认。
+
+telegram · zaihuapd · 12月10日 18:49
+
+**「背景」** 月之暗面（Moonshot AI）是 Kimi 智能助手的开发方，其旗舰模型 K3 总参数达 2.8 万亿，支持原生视觉与 100 万 token 上下文窗口，并通过 API 按输入、输出 token 计费。在轻量模型方面，DeepSeek 等厂商已推出主打推理速度与低成本的同类产品，成为此次 Kimi Flash 模型的直接对标对象。与此同时，国产 AI 芯片（如阿里平头哥）正逐步进入大模型推理适配环节，以缓解高端英伟达算力紧张的问题。
+
+**「影响」** 若该 Flash 模型如期发布并完成平头哥等国产芯片的推理适配，国内开发者将能在国产算力上以更低成本、更快速度调用 Kimi 轻量模型，同时月之暗面可把更多英伟达 B 系列算力留给下一代旗舰训练。不过相关规格与适配效果目前仅来自《晚点 LatePost》的二手报道，尚无官方基准数据佐证。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://kimi.moonshot.cn/?ref=ai-bar.cn">Kimi .ai - 会 推 理 解析，能深度思考的AI助手</a></li>
+<li><a href="https://www.kimi.ai/ru/ai-models/kimi-k3">Kimi K3: открытая модель 2.8T для кода и работы со знаниями</a></li>
+<li><a href="https://platform.kimi.com/docs/pricing/chat">模 型 推 理 价格说明 - Kimi API 开放 平 台</a></li>
+
+</ul>
+</details>
+
+**标签**: `#LLM inference`, `#Kimi/Moonshot`, `#domestic AI chips`, `#model efficiency`, `#AI hardware`
 
 ---
